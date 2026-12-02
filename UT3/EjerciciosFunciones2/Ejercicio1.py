@@ -4,4 +4,3 @@
 # de los valores necesarios, tomará por defecto el 8
 # Desde otro fichero. usa las funciones del módulo para calcular el área de un círculo con
 # radio 5, un cuadrado de lado 10 y un triángulo de base 4 y altura 6.
-
